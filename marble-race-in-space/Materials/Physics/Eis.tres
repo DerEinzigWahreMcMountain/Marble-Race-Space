@@ -1,0 +1,4 @@
+[gd_resource type="PhysicsMaterial" format=3 uid="uid://c0rnmimx8u1go"]
+
+[resource]
+friction = 0.0
