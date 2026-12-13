@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://btiboixefx5ti"]
+
+[ext_resource type="Script" uid="uid://btai35o1rtkje" path="res://Scripts/hud.gd" id="1_e0onf"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_3gfia"]
+
+[node name="HUD" type="Control" unique_id=815924485 node_paths=PackedStringArray("stopwatch_label")]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_e0onf")
+stopwatch_label = NodePath("StopwatchLabel")
+
+[node name="StopwatchLabel" type="Label" parent="." unique_id=452414485]
+layout_mode = 0
+offset_right = 62.0
+offset_bottom = 32.0
+text = "00:00:000"
+label_settings = SubResource("LabelSettings_3gfia")
+vertical_alignment = 1

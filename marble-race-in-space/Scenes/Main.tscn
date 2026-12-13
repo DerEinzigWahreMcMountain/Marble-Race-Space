@@ -4,6 +4,8 @@
 [ext_resource type="PackedScene" uid="uid://ckvwbyxm8kutk" path="res://Assets/Ecke.glb" id="1_r150o"]
 [ext_resource type="PhysicsMaterial" uid="uid://bswwt22lmcyg8" path="res://Materials/Physics/Metal.tres" id="1_rgh2o"]
 [ext_resource type="PhysicsMaterial" uid="uid://ci8hsv8cnp3il" path="res://Materials/Physics/Gummi.tres" id="2_pbw6q"]
+[ext_resource type="PackedScene" uid="uid://8umdqy0pcoou" path="res://Scenes/stopuhr.tscn" id="5_pbw6q"]
+[ext_resource type="PackedScene" uid="uid://btiboixefx5ti" path="res://Scenes/hud.tscn" id="6_v1gob"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_kln2b"]
 size = Vector3(12.10437, 1.9477539, 0.20654297)
@@ -158,3 +160,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.942643, -9.826622, -13.293
 [node name="Ziel" type="CollisionShape3D" parent="Area3D" unique_id=180840580]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.19616699, 1.6261234, 0.49050426)
 shape = SubResource("BoxShape3D_rgh2o")
+
+[node name="Stopuhr" parent="." unique_id=1326180198 instance=ExtResource("5_pbw6q")]
+
+[node name="HUD" parent="." unique_id=815924485 instance=ExtResource("6_v1gob")]
